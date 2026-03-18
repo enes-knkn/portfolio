@@ -105,7 +105,7 @@ export default function App() {
           <button onClick={() => scrollTo('projets')} className="px-8 py-4 bg-cyan-500 text-slate-950 font-bold rounded-lg hover:bg-cyan-400 transition-colors flex items-center justify-center">
             Voir mes projets <ChevronRight className="ml-2 w-5 h-5" />
           </button>
-          <a href="#" className="px-8 py-4 bg-slate-800 text-white font-medium rounded-lg hover:bg-slate-700 transition-colors flex items-center justify-center border border-slate-700">
+          <a href="/cv.pdf" target="_blank" rel="noopener noreferrer" className="px-8 py-4 bg-slate-800 text-white font-medium rounded-lg hover:bg-slate-700 transition-colors flex items-center justify-center border border-slate-700">
             <Download className="mr-2 w-5 h-5" /> Télécharger mon CV
           </a>
         </div>
@@ -332,7 +332,7 @@ export default function App() {
             </div>
             <span className="text-sm font-medium">LinkedIn</span>
           </a>
-          <a href="#" className="flex flex-col items-center text-slate-400 hover:text-cyan-400 transition-colors group">
+          <a href="https://github.com/enes-eken" target="_blank" rel="noreferrer" className="flex flex-col items-center text-slate-400 hover:text-cyan-400 transition-colors group">
             <div className="p-4 bg-slate-900 rounded-full border border-slate-800 group-hover:border-cyan-400/50 mb-3 transition-colors">
               <Github className="w-6 h-6" />
             </div>
